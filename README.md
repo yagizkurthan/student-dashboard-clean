@@ -1,14 +1,23 @@
 # Student Dashboard
 
-This is the Student Dashboard React app for the lab.
+React + Vite lab project for managing a simple student list.
 
-How to run locally:
+## Getting Started
 
-```powershell
+```bash
 npm install
 npm run dev
 ```
 
-GitHub Pages (deployed):
+This starts the Vite development server (typically at [http://localhost:5173](http://localhost:5173)).
 
-https://yagizkurthan.github.io/student-dashboard/
+## Project Structure
+
+- `src/App.jsx` – top-level application logic and state
+- `src/components/` – form, list, controls, and item components
+- `src/styles/lab-styles.css` – provided lab stylesheet
+
+## Notes
+
+- `node_modules/` and build outputs are ignored via `.gitignore`.
+- Run `npm run build` if you need a production bundle.
